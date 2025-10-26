@@ -1,0 +1,15 @@
+Alex Korp,3000
+Nikita Borisenko,2000
+Sitarama Raju,1000
+Olena Petrenko,4500
+Ivan Shevchenko,3200
+Maria Garcia,5500
+John Smith,4800
+Anna Kovalenko,3800
+David Chen,6200
+Sophie Laurent,4200
+Mohammed Ali,3600
+Elena Rodriguez,5000
+Yuki Tanaka,4100
+Viktor Melnyk,2800
+Sarah Johnson,5200
